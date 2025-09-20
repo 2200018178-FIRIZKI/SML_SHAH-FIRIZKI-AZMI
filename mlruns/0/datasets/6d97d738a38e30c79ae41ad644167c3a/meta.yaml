@@ -1,0 +1,20 @@
+digest: d179f386
+name: dataset
+profile: '{"num_rows": 5634, "num_elements": 107046}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "gender", "required": true},
+  {"type": "long", "name": "SeniorCitizen", "required": true}, {"type": "long", "name":
+  "Partner", "required": true}, {"type": "long", "name": "Dependents", "required":
+  true}, {"type": "double", "name": "tenure", "required": true}, {"type": "long",
+  "name": "PhoneService", "required": true}, {"type": "long", "name": "MultipleLines",
+  "required": true}, {"type": "long", "name": "InternetService", "required": true},
+  {"type": "long", "name": "OnlineSecurity", "required": true}, {"type": "long", "name":
+  "OnlineBackup", "required": true}, {"type": "long", "name": "DeviceProtection",
+  "required": true}, {"type": "long", "name": "TechSupport", "required": true}, {"type":
+  "long", "name": "StreamingTV", "required": true}, {"type": "long", "name": "StreamingMovies",
+  "required": true}, {"type": "long", "name": "Contract", "required": true}, {"type":
+  "long", "name": "PaperlessBilling", "required": true}, {"type": "long", "name":
+  "PaymentMethod", "required": true}, {"type": "double", "name": "MonthlyCharges",
+  "required": true}, {"type": "double", "name": "TotalCharges", "required": true}]}'
+source: '{"tags": {"mlflow.user": "A S U S", "mlflow.source.name": "y:\\SML_SHAH FIRIZKI
+  AZMI\\Membangun_model\\modelling.py", "mlflow.source.type": "LOCAL"}}'
+source_type: code

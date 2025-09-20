@@ -1,0 +1,37 @@
+Eksperimen SML - SHAHR FIRIZKI AZMI
+
+Struktur Proyek:
+  - modelling.py: Script utama training model Random Forest untuk prediksi churn pelanggan Telco. Menggunakan MLflow untuk tracking dan logging otomatis.
+  - modelling_tuning.py: Script advanced untuk hyperparameter tuning Random Forest dengan GridSearchCV, logging ke MLflow dan DagsHub.
+  - requirements.txt: Daftar dependensi Python (pandas, scikit-learn, mlflow).
+  - screenshoot_dashboard.png: Bukti visualisasi dashboard hasil monitoring.
+  - screenshoot_artifak.png: Bukti artefak model/eksperimen.
+  - DagsHub.txt: Tautan ke eksperimen DagsHub (https://dagshub.com/2200018178/Workflow-CI_SHAH-FIRIZKI-AZMI/experiments).
+
+
+Link Repository Eksperimen (proses eksplorasi, EDA, preprocessing, dan modelling):
+https://github.com/2200018178-FIRIZKI/SML_SHAH-FIRIZKI-AZMI
+
+Proses eksperimen dilakukan sesuai Template Eksperimen MSML, meliputi:
+- Perkenalan dataset
+- Import library
+- Pemuatan dataset
+- Exploratory Data Analysis (EDA)
+- Data preprocessing
+Seluruh proses terdokumentasi di notebook dan script pada folder preprocessing.
+
+Deskripsi Eksperimen:
+1. Data preprocessing dilakukan pada dataset Telco Customer Churn, hasilnya disimpan di folder preprocessing.
+2. Script modelling.py melakukan training Random Forest, logging ke MLflow, dan evaluasi akurasi.
+3. Script modelling_tuning.py melakukan tuning parameter, logging metrik (accuracy, f1, precision, recall) ke MLflow dan DagsHub.
+4. Semua dependensi didefinisikan di requirements.txt agar reproducible.
+5. Bukti dashboard dan artefak disimpan sebagai screenshot.
+6. Eksperimen dapat diakses dan direplikasi melalui DagsHub.
+
+Catatan:
+- File preprocessing dan artefak model tersimpan di folder terkait.
+- Semua workflow dapat dijalankan di environment Python 3.10 sesuai requirements.txt.
+- Dokumentasi dan bukti visual tersedia untuk validasi hasil eksperimen.
+
+Penulis: Shah Firizki Azmi
+Tanggal: 20 September 2025
