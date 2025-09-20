@@ -11,3 +11,5 @@ Workflow-CI/
 data/chunks_head/000001
 data/chunks_head/000002
 Monitoring dan Logging/prometheus.exe
+data/chunks_head/
+Monitoring dan Logging/prometheus.exe
