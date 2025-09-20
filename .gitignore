@@ -6,3 +6,8 @@ __pycache__/
 .env
 .env.*
 .ipynb_checkpoints/
+Workflow-CI/
+# Abaikan file besar
+data/chunks_head/000001
+data/chunks_head/000002
+Monitoring dan Logging/prometheus.exe
